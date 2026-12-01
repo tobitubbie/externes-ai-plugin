@@ -1,0 +1,13 @@
+{
+	"name": "ext-plugin-2",
+	"version": "0.0.1",
+	"description": "dummy plugin #2",
+    "author": {
+        "name": "test-author",
+        "email": "test-author@example.com",
+        "url": "https://example-author-url.com"
+    },
+    "homepage": "https://example-homepage.com",
+    "keywords": ["keyword-1", "keyword-2", "test", "testestest"],
+    "tags": ["tag-1", "tag-2", "test", "testestest"]
+}
